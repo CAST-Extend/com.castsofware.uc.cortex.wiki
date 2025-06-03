@@ -42,10 +42,10 @@ Create in Console a UA job for Cortex technology
 
 <a name="expect"></a>
 # What results can you expect?
-Links from 
+Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
 <a name="links"></a>
 ## Links
-N/A
+Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
 <a name="rules"></a>
 ## List of quality rules
 N/A
@@ -59,4 +59,3 @@ None
 # Release Notes
 ## Version 0.9.4
 * Initial version published
-
