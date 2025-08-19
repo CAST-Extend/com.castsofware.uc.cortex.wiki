@@ -43,6 +43,9 @@ Create in Console a UA job for Cortex technology
 <a name="expect"></a>
 # What results can you expect?
 Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
+![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsofware.uc.cortex/refs/heads/main/Screenshot%202025-08-19%20154426.jpg)
+![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsofware.uc.cortex/refs/heads/main/Screenshot%202025-08-19%20154517.jpg)
+
 <a name="links"></a>
 ## Links
 Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
