@@ -29,9 +29,7 @@ When you have Cortex scheduler technology in the application
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 This extension is compatible with **all AIP versions 8.3.x**  
-
-
-This extension is compatible with all AIP versions 8.3.x  
+ 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
@@ -42,7 +40,6 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 
 <a name="configuration"></a>
-# Configuration instructions
 # Configuration instructions
 Once registered, this extension is integrated into a manual process of a Universal Analysis.  
     
