@@ -57,5 +57,5 @@ None
 <a name="limitations"></a>
 <a name="rn"></a>
 # Release Notes
-## Version 0.9.4
+## Version 1.0.0
 * Initial version published
