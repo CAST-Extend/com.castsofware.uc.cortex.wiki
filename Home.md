@@ -20,35 +20,62 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-Cortex scheduler coverage
+This extension adds support for **Cortex scheduler** source code.  
 
 <a name="situation"></a>
 # In what situation should you install this extension?
 When you have Cortex scheduler technology in the application    
+
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
+This extension is compatible with **all AIP versions 8.3.x**  
+
 
 This extension is compatible with all AIP versions 8.3.x  
 <a name="supporteddbms"></a>
 # Supported DBMS servers
-N/A
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS3 | CSS4| PG On Linux|
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+
 
 <a name="configuration"></a>
 # Configuration instructions
-N/A      
+# Configuration instructions
+Once registered, this extension is integrated into a manual process of a Universal Analysis.  
+    
 <a name="operation"></a>
 # Operation instructions
 Create in Console a UA job for Cortex technology        
 
 <a name="expect"></a>
 # What results can you expect?
+
+<a name="objects"></a>
+## List of custom objects
+| ID          | Custom object type    | 
+| ------------|----------------------|
+| 2240006     | CortexPlanset|
+| 2240007       | CortexJobset       |
+
+
+<a name="links"></a>
+## Links
+
+## List of links between custom objects
+| link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| useLink | Cortex Job set   |  JCL Job| useLink between Cortex job set and JCL job|
+| useLink | Planset Job set   |  Cortex Job set| useLink between Planset job set and Cortex Job set|
+
+
 Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
 ![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsofware.uc.cortex/refs/heads/main/Screenshot%202025-08-19%20154426.jpg)
 ![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsofware.uc.cortex/refs/heads/main/Screenshot%202025-08-19%20154517.jpg)
 
-<a name="links"></a>
-## Links
-Links between Cortex Jobs/Planset and JCL Jobs or JCL Procedures 
+
 <a name="rules"></a>
 ## List of quality rules
 N/A
