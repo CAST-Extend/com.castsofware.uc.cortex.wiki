@@ -62,7 +62,7 @@ Create in Console a UA job for Cortex technology
 ## Links
 
 ## List of links between custom objects
-| link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
+| link type| Caller type     | Callee type     | Detection pattern (as of v1.0.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | useLink | Cortex Job set   |  JCL Job| useLink between Cortex job set and JCL job|
 | useLink | Planset Job set   |  Cortex Job set| useLink between Planset job set and Cortex Job set|
